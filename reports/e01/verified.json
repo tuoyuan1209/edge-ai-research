@@ -1,0 +1,20 @@
+{
+  "torch": "2.5.0",
+  "cuda": "12.4",
+  "python": "3.12.9",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "capability": [
+    8,
+    9
+  ],
+  "revision": "57b5d0082d5fc5214b26571347b9c90875fb99af",
+  "0-4096": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 55, 13.52 W, P3, 42 %\n",
+  "0-1048576": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 55, 14.15 W, P0, 33 %\n",
+  "0-16777216": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 55, 14.15 W, P0, 33 %\n",
+  "1-1048576": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 57, 25.29 W, P0, 33 %\n",
+  "1-16777216": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 57, 25.84 W, P0, 33 %\n",
+  "1-4096": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 57, 39.22 W, P0, 33 %\n",
+  "2-16777216": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 58, 39.22 W, P0, 33 %\n",
+  "2-4096": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 58, 48.58 W, P0, 33 %\n",
+  "2-1048576": "driver_version, temperature.gpu, power.draw [W], pstate, utilization.gpu [%]\n575.51.03, 58, 48.58 W, P0, 33 %\n"
+}
