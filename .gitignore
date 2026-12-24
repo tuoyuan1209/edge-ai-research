@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env*
+*.engine
+*.plan
+*.onnx
+*.pt
+*.nsys-rep
+*.ncu-rep
+data/
